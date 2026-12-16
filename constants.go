@@ -11,8 +11,8 @@ import (
 	"image/color"
 )
 
-const ReleaseUrl = "https://api.github.com/repos/xLeff/Equicord/releases/latest"
-const ReleaseUrlFallback = "https://api.github.com/repos/xLeff/Equicord/releases/latest"
+const ReleaseUrl = "https://api.github.com/repos/xLeff/Equilotl/releases/tags/devbuild"
+const ReleaseUrlFallback = "https://api.github.com/repos/xLeff/Equilotl/releases/tags/devbuild"
 const InstallerReleaseUrl = "https://api.github.com/repos/xLeff/Equilotl/releases/latest"
 const InstallerReleaseUrlFallback = "https://api.github.com/repos/xLeff/Equilotl/releases/latest"
 
